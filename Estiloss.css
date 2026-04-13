@@ -1,0 +1,32 @@
+/* Estilos básicos para personalizar un poco Bootstrap */
+
+body {
+    background-color: #f8f9fa; /* Un gris muy claro de fondo */
+}
+
+header {
+    background-color: #212529; /* Gris oscuro para el encabezado */
+}
+
+/* Ajuste para que las tarjetas tengan el mismo tamaño */
+.card {
+    height: 100%;
+    border: 1px solid #ddd;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    color: #055160; /* Un azul oscuro que combina con el botón Info */
+}
+
+/* El botón de enviar ahora es el color "Info" de Bootstrap */
+.btn-info {
+    color: white;
+    font-weight: bold;
+}
+
+/* Ajuste sencillo para el pie de página */
+footer {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
